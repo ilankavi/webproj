@@ -1,0 +1,19 @@
+<h2>Admin Dashboard</h2>
+<table border="1" cellpadding="5" cellspacing="0">
+  <tr>
+    <th>Name</th>
+    <th>Department</th>
+    <th>Year</th>
+    <th>Email</th>
+    <th>Contact</th>
+    <th>Action</th>
+  </tr>
+  <tr *ngFor="let reg of registrations; let i = index">
+    <td>{{ reg.name }}</td>
+    <td>{{ reg.department }}</td>
+    <td>{{ reg.year }}</td>
+    <td>{{ reg.email }}</td>
+    <td>{{ reg.contact }}</td>
+    <td><button (click)="delete(i)">Delete</button></td>
+  </tr>
+</table>
